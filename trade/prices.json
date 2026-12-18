@@ -1,103 +1,73 @@
 {
-  "updated": "2026-12-17T22:22:09.775726+00:00",
+  "updated": "2026-12-18T17:58:20.100955+00:00",
   "stocks": {
     "NVDA": {
-      "price": 135.36,
-      "previousClose": 124.9,
-      "marketState": "POST",
-      "avg20d": 139.53,
-      "forwardPE": 8.29,
-      "postMarketPrice": 135.36,
-      "postMarketChange": -3.12,
-      "postMarketChangePercent": -2.25
+      "price": 138.81,
+      "previousClose": 134.37,
+      "marketState": "REGULAR",
+      "avg20d": 139.19,
+      "forwardPE": 8.35
     },
     "MU": {
-      "price": 811.8,
-      "previousClose": 813.03,
-      "marketState": "POST",
-      "avg20d": 709.69,
-      "forwardPE": 4.22,
-      "postMarketPrice": 811.8,
-      "postMarketChange": -49.53,
-      "postMarketChangePercent": -5.75
+      "price": 791.97,
+      "previousClose": 793.31,
+      "marketState": "REGULAR",
+      "avg20d": 714.76,
+      "forwardPE": 3.85
     },
     "VOO": {
-      "price": 659.0,
-      "previousClose": 641.29,
-      "marketState": "POST",
-      "avg20d": 659.59,
-      "postMarketPrice": 659.0,
-      "postMarketChange": -2.53,
-      "postMarketChangePercent": -0.38
+      "price": 668.94,
+      "previousClose": 657.57,
+      "marketState": "REGULAR",
+      "avg20d": 660.14
     },
     "QQQ": {
-      "price": 663.6,
-      "previousClose": 640.86,
-      "marketState": "POST",
-      "avg20d": 646.7,
-      "postMarketPrice": 663.6,
-      "postMarketChange": -4.13,
-      "postMarketChangePercent": -0.62
+      "price": 673.94,
+      "previousClose": 661.14,
+      "marketState": "REGULAR",
+      "avg20d": 648.14
     },
     "LITE": {
-      "price": 683.51,
-      "previousClose": 635.0,
-      "marketState": "POST",
-      "avg20d": 561.85,
-      "forwardPE": 17.44,
-      "postMarketPrice": 683.51,
-      "postMarketChange": -15.8,
-      "postMarketChangePercent": -2.26
+      "price": 687.68,
+      "previousClose": 675.0,
+      "marketState": "REGULAR",
+      "avg20d": 569.48,
+      "forwardPE": 17.15
     },
     "GOOGL": {
-      "price": 277.81,
-      "previousClose": 267.05,
-      "marketState": "POST",
-      "avg20d": 278.97,
-      "forwardPE": 18.17,
-      "postMarketPrice": 277.81,
-      "postMarketChange": -2.04,
-      "postMarketChangePercent": -0.73
+      "price": 282.3,
+      "previousClose": 275.19,
+      "marketState": "REGULAR",
+      "avg20d": 279.46,
+      "forwardPE": 18.32
     },
     "META": {
-      "price": 699.6,
-      "previousClose": 679.67,
-      "marketState": "POST",
-      "avg20d": 637.71,
-      "forwardPE": 19.79,
-      "postMarketPrice": 699.6,
-      "postMarketChange": -2.69,
-      "postMarketChangePercent": -0.38
+      "price": 713.52,
+      "previousClose": 699.17,
+      "marketState": "REGULAR",
+      "avg20d": 643.61,
+      "forwardPE": 20.07
     },
     "MSFT": {
-      "price": 440.49,
-      "previousClose": 424.02,
-      "marketState": "POST",
-      "avg20d": 464.87,
-      "forwardPE": 18.13,
-      "postMarketPrice": 440.49,
-      "postMarketChange": 0.49,
-      "postMarketChangePercent": 0.11
+      "price": 448.03,
+      "previousClose": 440.8,
+      "marketState": "REGULAR",
+      "avg20d": 462.35,
+      "forwardPE": 18.49
     },
     "VST": {
-      "price": 134.59,
-      "previousClose": 130.36,
-      "marketState": "POST",
-      "avg20d": 128.0,
-      "forwardPE": 14.19,
-      "postMarketPrice": 134.59,
-      "postMarketChange": -0.91,
-      "postMarketChangePercent": -0.67
+      "price": 138.9,
+      "previousClose": 133.13,
+      "marketState": "REGULAR",
+      "avg20d": 128.73,
+      "forwardPE": 14.12
     },
     "ETN": {
-      "price": 329.02,
-      "previousClose": 316.0,
-      "marketState": "POST",
-      "avg20d": 328.94,
-      "forwardPE": 20.35,
-      "postMarketPrice": 329.02,
-      "postMarketChange": -2.87,
-      "postMarketChangePercent": -0.86
+      "price": 335.93,
+      "previousClose": 326.28,
+      "marketState": "REGULAR",
+      "avg20d": 329.21,
+      "forwardPE": 20.53
     }
   }
 }
