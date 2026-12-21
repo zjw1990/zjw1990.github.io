@@ -1,101 +1,101 @@
 {
-  "updated": "2026-12-18T21:46:21.832133+00:00",
+  "updated": "2026-12-21T21:26:18.532059+00:00",
   "stocks": {
     "NVDA": {
-      "price": 140.82,
-      "previousClose": 134.37,
+      "price": 141.54,
+      "previousClose": 141.28,
       "marketState": "POST",
-      "avg20d": 139.31,
-      "forwardPE": 8.5,
-      "postMarketPrice": 140.82,
-      "postMarketChange": -0.68,
-      "postMarketChangePercent": -0.48
+      "avg20d": 140.11,
+      "forwardPE": 8.51,
+      "postMarketPrice": 141.54,
+      "postMarketChange": -0.01,
+      "postMarketChangePercent": -0.01
     },
     "MU": {
-      "price": 804.1,
-      "previousClose": 793.31,
+      "price": 799.36,
+      "previousClose": 802.98,
       "marketState": "POST",
-      "avg20d": 715.48,
-      "forwardPE": 3.91,
-      "postMarketPrice": 804.1,
-      "postMarketChange": -0.47,
-      "postMarketChangePercent": -0.06
+      "avg20d": 725.76,
+      "forwardPE": 3.88,
+      "postMarketPrice": 799.36,
+      "postMarketChange": -0.04,
+      "postMarketChangePercent": -0.01
     },
     "VOO": {
-      "price": 670.59,
-      "previousClose": 657.57,
+      "price": 672.95,
+      "previousClose": 671.69,
       "marketState": "POST",
-      "avg20d": 660.23,
-      "postMarketPrice": 670.59,
-      "postMarketChange": -0.47,
-      "postMarketChangePercent": -0.07
+      "avg20d": 662.08,
+      "postMarketPrice": 672.95,
+      "postMarketChange": 0.45,
+      "postMarketChangePercent": 0.07
     },
     "QQQ": {
-      "price": 677.38,
-      "previousClose": 661.14,
+      "price": 677.95,
+      "previousClose": 678.6,
       "marketState": "POST",
-      "avg20d": 648.34,
-      "postMarketPrice": 677.38,
-      "postMarketChange": -0.45,
-      "postMarketChangePercent": -0.07
+      "avg20d": 651.82,
+      "postMarketPrice": 677.95,
+      "postMarketChange": 0.15,
+      "postMarketChangePercent": 0.02
     },
     "LITE": {
-      "price": 690.0,
-      "previousClose": 675.0,
+      "price": 686.44,
+      "previousClose": 691.5,
       "marketState": "POST",
-      "avg20d": 569.65,
-      "forwardPE": 17.24,
-      "postMarketPrice": 690.0,
-      "postMarketChange": -2.4,
-      "postMarketChangePercent": -0.35
+      "avg20d": 581.06,
+      "forwardPE": 17.18,
+      "postMarketPrice": 686.44,
+      "postMarketChange": -3.52,
+      "postMarketChangePercent": -0.51
     },
     "GOOGL": {
-      "price": 282.9,
-      "previousClose": 275.19,
+      "price": 290.75,
+      "previousClose": 284.1,
       "marketState": "POST",
-      "avg20d": 279.47,
-      "forwardPE": 18.33,
-      "postMarketPrice": 282.9,
-      "postMarketChange": 0.11,
-      "postMarketChangePercent": 0.04
+      "avg20d": 280.72,
+      "forwardPE": 18.84,
+      "postMarketPrice": 290.75,
+      "postMarketChange": 0.78,
+      "postMarketChangePercent": 0.27
     },
     "META": {
-      "price": 713.0,
-      "previousClose": 699.17,
+      "price": 722.0,
+      "previousClose": 713.31,
       "marketState": "POST",
-      "avg20d": 643.55,
-      "forwardPE": 20.04,
-      "postMarketPrice": 713.0,
-      "postMarketChange": 0.54,
-      "postMarketChangePercent": 0.08
+      "avg20d": 651.65,
+      "forwardPE": 20.32,
+      "postMarketPrice": 722.0,
+      "postMarketChange": -0.1,
+      "postMarketChangePercent": -0.01
     },
     "MSFT": {
-      "price": 452.15,
-      "previousClose": 440.8,
+      "price": 459.8,
+      "previousClose": 453.5,
       "marketState": "POST",
-      "avg20d": 462.56,
-      "forwardPE": 18.66,
-      "postMarketPrice": 452.15,
-      "postMarketChange": 0.39,
-      "postMarketChangePercent": 0.09
+      "avg20d": 461.27,
+      "forwardPE": 18.95,
+      "postMarketPrice": 459.8,
+      "postMarketChange": 0.37,
+      "postMarketChangePercent": 0.08
     },
     "VST": {
-      "price": 139.7,
-      "previousClose": 133.13,
+      "price": 148.86,
+      "previousClose": 139.7,
       "marketState": "POST",
-      "avg20d": 128.78,
-      "forwardPE": 14.22,
-      "postMarketPrice": 139.7,
-      "postMarketChange": -0.16,
-      "postMarketChangePercent": -0.11
+      "avg20d": 130.46,
+      "forwardPE": 15.14,
+      "postMarketPrice": 148.86,
+      "postMarketChange": 0.45,
+      "postMarketChangePercent": 0.3
     },
     "ETN": {
-      "price": 335.34,
-      "previousClose": 326.28,
+      "price": 337.04,
+      "previousClose": 335.34,
       "marketState": "POST",
-      "avg20d": 329.18,
-      "forwardPE": 20.5,
-      "postMarketPrice": 335.34,
+      "avg20d": 330.46,
+      "forwardPE": 20.6,
+      "postMarketPrice": 337.04,
       "postMarketChange": 0.0,
       "postMarketChangePercent": 0.0
     }
