@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T23:40:28.240004+00:00",
+  "updated": "2026-12-25T19:11:34.027915+00:00",
   "stocks": {
     "NVDA": {
       "price": 140.86,
       "previousClose": 140.88,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 137.54,
       "forwardPE": 8.52,
       "postMarketPrice": 140.86,
@@ -14,7 +14,7 @@
     "MU": {
       "price": 757.34,
       "previousClose": 767.49,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 744.08,
       "forwardPE": 3.69,
       "postMarketPrice": 757.34,
@@ -24,7 +24,7 @@
     "VOO": {
       "price": 680.2,
       "previousClose": 676.22,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 662.59,
       "postMarketPrice": 680.2,
       "postMarketChange": 0.03,
@@ -33,7 +33,7 @@
     "QQQ": {
       "price": 679.75,
       "previousClose": 678.09,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 656.12,
       "postMarketPrice": 679.75,
       "postMarketChange": 0.31,
@@ -42,7 +42,7 @@
     "LITE": {
       "price": 628.5,
       "previousClose": 643.96,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 601.12,
       "forwardPE": 15.74,
       "postMarketPrice": 628.5,
@@ -52,9 +52,9 @@
     "GOOGL": {
       "price": 291.73,
       "previousClose": 289.54,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 282.66,
-      "forwardPE": 19.02,
+      "forwardPE": 18.94,
       "postMarketPrice": 291.73,
       "postMarketChange": -0.19,
       "postMarketChangePercent": -0.07
@@ -62,7 +62,7 @@
     "META": {
       "price": 736.25,
       "previousClose": 729.6,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 671.81,
       "forwardPE": 20.72,
       "postMarketPrice": 736.25,
@@ -72,7 +72,7 @@
     "MSFT": {
       "price": 465.23,
       "previousClose": 461.3,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 456.63,
       "forwardPE": 19.26,
       "postMarketPrice": 465.23,
@@ -82,7 +82,7 @@
     "VST": {
       "price": 148.85,
       "previousClose": 148.26,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 134.24,
       "forwardPE": 15.12,
       "postMarketPrice": 148.85,
@@ -92,7 +92,7 @@
     "ETN": {
       "price": 335.15,
       "previousClose": 335.92,
-      "marketState": "POST",
+      "marketState": "CLOSED",
       "avg20d": 331.82,
       "forwardPE": 20.49,
       "postMarketPrice": 335.15,
