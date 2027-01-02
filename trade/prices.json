@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:40:03.415947+00:00",
+  "updated": "2027-01-02T01:49:09.322339+00:00",
   "stocks": {
     "NVDA": {
       "price": 134.45,
@@ -18,8 +18,8 @@
       "avg20d": 746.38,
       "forwardPE": 3.27,
       "postMarketPrice": 675.62,
-      "postMarketChange": -4.41,
-      "postMarketChangePercent": -0.65
+      "postMarketChange": -3.68,
+      "postMarketChangePercent": -0.54
     },
     "VOO": {
       "price": 664.4,
@@ -44,7 +44,7 @@
       "previousClose": 618.62,
       "marketState": "CLOSED",
       "avg20d": 613.78,
-      "forwardPE": 15.1,
+      "forwardPE": 15.08,
       "postMarketPrice": 602.78,
       "postMarketChange": -2.63,
       "postMarketChangePercent": -0.43
@@ -56,8 +56,8 @@
       "avg20d": 281.57,
       "forwardPE": 18.18,
       "postMarketPrice": 280.51,
-      "postMarketChange": -0.74,
-      "postMarketChangePercent": -0.26
+      "postMarketChange": -0.51,
+      "postMarketChangePercent": -0.18
     },
     "META": {
       "price": 701.78,
@@ -74,10 +74,10 @@
       "previousClose": 461.55,
       "marketState": "CLOSED",
       "avg20d": 452.28,
-      "forwardPE": 18.84,
+      "forwardPE": 18.88,
       "postMarketPrice": 456.5,
-      "postMarketChange": -0.81,
-      "postMarketChangePercent": -0.18
+      "postMarketChange": -0.96,
+      "postMarketChangePercent": -0.21
     },
     "VST": {
       "price": 138.31,
